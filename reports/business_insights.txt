@@ -1,0 +1,39 @@
+
+================================================================================
+REPORTE DE INSIGHTS - PREDICCIÓN DE CHURN EN TELECOMUNICACIONES
+================================================================================
+
+
+
+1. RESUMEN EJECUTIVO
+   - Se entrenaron 5 modelos de ML para predecir churn de clientes telecom
+   - Mejor modelo: Logistic Regression (ROC-AUC: 0.8477)
+   - Se identificaron 359 clientes de alto riesgo en el set de test
+
+2. HALLAZGOS CLAVE
+   - La tasa de churn en el dataset es ~26.5%
+   - Los contratos mes a mes tienen la mayor tasa de churn (~42%)
+   - Clientes con menor tenure tienen mayor probabilidad de churn
+   - Los cargos mensuales altos están correlacionados con mayor churn
+   - La falta de servicios de soporte técnico y seguridad online aumenta el riesgo
+
+3. RECOMENDACIONES ACCIONABLES
+   a) Programa de retención temprana: Focalizar en clientes con tenure < 12 meses
+   b) Incentivos de contrato: Ofrecer beneficios por migrar a contratos anuales
+   c) Bundles de servicios: Promover paquetes que incluyan seguridad y soporte
+   d) Monitoreo proactivo: Implementar scoring mensual de riesgo de churn
+   e) Intervención personalizada: Contactar clientes con probabilidad > 0.7
+
+4. MÉTRICAS DE MODELO
+   Logistic Regression       | AUC: 0.8477 | F1: 0.6143 | Acc: 0.7353
+   Random Forest             | AUC: 0.8400 | F1: 0.6163 | Acc: 0.7658
+   LightGBM                  | AUC: 0.8319 | F1: 0.5868 | Acc: 0.7771
+   XGBoost                   | AUC: 0.8319 | F1: 0.5802 | Acc: 0.7771
+   Gradient Boosting         | AUC: 0.8309 | F1: 0.5794 | Acc: 0.7764
+
+5. PRÓXIMOS PASOS
+   - Implementar pipeline de scoring en producción
+   - Configurar monitoreo de data drift y model drift
+   - A/B testing de estrategias de retención basadas en el modelo
+   - Reentrenamiento periódico con datos actualizados
+================================================================================
